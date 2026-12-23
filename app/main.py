@@ -85,7 +85,9 @@ def sitemap_xml(request: Request):
 def health():
     return {"status": "ok", "app": APP_NAME}
 
-
+@app.get("/googleb445833a6e65bd97.html", include_in_schema=False)
+def google_verify():
+    return PlainTextResponse("google-site-verification: googleb445833a6e65bd97.html")
 @app.get("/{full_path:path}", include_in_schema=False)
 def spa_fallback(full_path: str):
     if full_path.startswith("api/"):
