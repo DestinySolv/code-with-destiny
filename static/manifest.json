@@ -1,0 +1,17 @@
+{
+  "name": "Code With Destiny",
+  "short_name": "CodeDestiny",
+  "description": "Learn Code, AI & Cybersecurity. Build Your Future.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

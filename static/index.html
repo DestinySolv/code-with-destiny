@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code With Destiny — Learn Code, AI &amp; Cybersecurity</title>
+  <meta name="description" content="Learn Programming, Explore AI, Master Cybersecurity and Build Your Future with courses, offline study notes, coding playground, defensive labs, and AI tutor." />
+  <meta property="og:title" content="Code With Destiny — Learn. Build. Create." />
+  <meta property="og:description" content="Learn Code, AI & Cybersecurity. Build Your Future." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="brand" data-link>
+        <img src="/static/logo.svg" alt="Code With Destiny" class="brand-logo" />
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="/courses" data-link>Courses</a>
+        <a href="/resources" data-link>Resources</a>
+        <a href="/paths" data-link>Paths</a>
+        <a href="/playground" data-link>Playground</a>
+        <a href="/cyber-lab" data-link>Cyber Lab</a>
+        <a href="/ai" data-link>AI Tutor</a>
+        <a href="/blog" data-link>Blog</a>
+        <a href="/how-to-access" data-link>Get Access</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" title="Toggle Dark/Light Theme" aria-label="Toggle theme">☀</button>
+        <button class="icon-btn" id="search-open-btn" title="Search" aria-label="Search">⌕</button>
+        <span id="auth-nav-slot"></span>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="app-main"></main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">CODE WITH DESTINY</div>
+        <p class="muted">Learn. Build. Create.</p>
+        <p class="muted small">Learn Code, AI &amp; Cybersecurity. Build Your Future.</p>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <a href="/programming" data-link>Programming</a>
+        <a href="/ai-hub" data-link>Artificial Intelligence</a>
+        <a href="/cybersecurity" data-link>Cybersecurity Academy</a>
+        <a href="/paths" data-link>Learning Paths</a>
+      </div>
+      <div>
+        <h4>Practice</h4>
+        <a href="/playground" data-link>Coding Playground</a>
+        <a href="/challenges" data-link>Coding Challenges</a>
+        <a href="/cyber-lab" data-link>Cybersecurity Lab</a>
+        <a href="/projects" data-link>Projects</a>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <a href="/resources" data-link>Offline Notes Library</a>
+        <a href="/how-to-access" data-link>How to Get Access</a>
+        <a href="/verify-certificate" data-link>Verify Certificate</a>
+        <a href="/ai" data-link>Code With Destiny AI</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span class="muted small">© <span id="footer-year"></span> Code With Destiny. Authorized, legal &amp; defensive education only.</span>
+      <div class="footer-socials" id="footer-socials"></div>
+    </div>
+  </footer>
+
+  <!-- Global Search Modal -->
+  <div class="modal-backdrop hidden" id="search-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Global Search</h3>
+        <button class="icon-btn" id="search-close-btn" aria-label="Close">✕</button>
+      </div>
+      <div class="row gap-sm">
+        <input id="global-search-input" class="input" type="search" placeholder="Search courses, notes, cheat sheets, projects, blog..." />
+        <select id="global-search-pillar" class="input" style="max-width:170px">
+          <option value="">All Pillars</option>
+          <option value="programming">Programming</option>
+          <option value="ai">AI</option>
+          <option value="cybersecurity">Cybersecurity</option>
+        </select>
+        <button class="btn btn-primary" id="global-search-go">Search</button>
+      </div>
+      <div id="global-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/pages_public.js"></script>
+  <script src="/static/js/pages_learn.js"></script>
+  <script src="/static/js/pages_user.js"></script>
+  <script src="/static/js/pages_admin.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
